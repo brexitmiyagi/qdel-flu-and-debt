@@ -1,0 +1,13 @@
+item,value,unit,source,checked
+sofia2_sars_antigen_plus_kit,653.00,USD per 25 tests,Fisher Scientific 23-044-183 (Quidel 20405),2026-12-21
+sofia_flu_ab_kit,871.50,USD per 25 tests (list),Fisher Scientific 23-043-070 (Quidel 20218),2026-12-21
+sofia2_flu_sars_combo_kit,984.50,USD per 25 tests,Fisher Scientific 23-044-155 (Quidel 20377),2026-12-21
+medicare_87400_per_unit_office,13.82,USD (flu A or B each; FIA read on an analyzer; NCCI allows 2 units),CMS PSPS 2025 place of service 11; NCCI Policy Manual 2026 ch. X item 16,2026-12-21
+medicare_87426_per_test_office,35.11,USD (SARS-CoV-2 antigen; FIA read on an analyzer),CMS PSPS 2025 place of service 11,2026-12-21
+medicare_87812_national_limit_2026,74.48,USD (new 2026 code: visual-read SARS-CoV-2 + flu A/B combo),PayerPrice; Rhino Diagnostics; Find-A-Code (CMS CLFS file sits behind an AMA licence I did not accept),2026-12-21
+medicare_87804_per_test_office,16.48,USD (visual flu; not the Sofia code),CMS PSPS 2025 place of service 11,2026-12-21
+medicare_87811_per_test_office,40.63,USD,CMS PSPS 2025 place of service 11,2026-12-21
+medicare_87811_per_test_urgent_care,41.22,USD,CMS PSPS 2025 place of service 20,2026-12-21
+medicare_87428_per_test_office,69.47,USD,CMS PSPS 2025 place of service 11,2026-12-21
+sofia2_sars_antigen_plus_clearance,DEN220039 (2023-03-08); K233688 (2023-12-13),FDA,openFDA 510k,2026-12-21
+sofia_flu_ab_clearance,K153012 (2016-01-12); K162438 (2017-04-14) on Sofia 2,FDA,openFDA 510k,2026-12-21

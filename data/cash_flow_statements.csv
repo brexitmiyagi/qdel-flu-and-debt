@@ -1,0 +1,30 @@
+line,fy2025,nine_m_2026,source
+adjusted_ebitda,597.0,386.0,Q4 2025 and Q3 2026 releases (non-GAAP reconciliation)
+depreciation_amortization,442.0,349.2,cash flow statements
+interest_expense,177.6,161.2,releases
+tax_provision,24.1,14.9,releases
+adjustments_excluded_from_adj_ebitda,1085.1,99.2,releases (sum of reconciling items other than D&A interest and tax)
+noncash_goodwill_impairment,700.7,0.0,cash flow statement
+noncash_asset_impairment,9.7,12.5,cash flow statement
+noncash_restructuring_asset_writeoff,152.2,2.1,cash flow statement
+noncash_loss_on_extinguishment,5.1,0.0,cash flow statement
+noncash_cloud_amortization,0.0,26.3,cash flow statement (FY2025 statement shows no separate line; 27.0 sits in other assets)
+stock_based_comp,45.9,34.7,cash flow statement (expensed inside adjusted EBITDA)
+deferred_tax,6.3,-4.0,cash flow statement
+other_noncash,0.9,2.9,cash flow statement
+grifols_termination_paid,0.0,-25.0,cash flow statement ($65m accrued in Q4 2025; payable over three years per FY2025 10-K)
+accounts_receivable,-117.5,40.4,cash flow statement
+inventories,-148.3,-188.8,cash flow statement
+instrument_transfers_to_ppe,167.3,115.8,FY2025 10-K liquidity section; Q3 2026 10-Q supplemental
+prepaid_and_other_assets,-34.6,13.6,cash flow statement
+accounts_payable,40.0,-19.5,cash flow statement
+accrued_payroll,0.9,-45.6,cash flow statement
+income_tax_payable,41.7,7.6,cash flow statement
+other_liabilities,92.0,-91.9,cash flow statement
+cfo,105.2,-124.0,cash flow statement
+capex,-188.2,-80.5,cash flow statement
+acquisition_lex,0.0,-98.4,cash flow statement (investing; not in free cash flow)
+deferred_revenue_recognised_from_opening_balance,,33.1,Q3 2026 10-Q revenue note
+optimization_plan_total_charges,100.0,,Q3 2026 10-Q (about $100m through 2027; $36.7m incurred to date)
+optimization_plan_incurred_to_date,36.7,,Q3 2026 10-Q
+optimization_plan_net_savings,50.0,,Q3 2026 10-Q (about $50m through 2027)

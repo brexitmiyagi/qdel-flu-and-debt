@@ -1,0 +1,16 @@
+item,value,source
+max_leverage_relief_to_2028_07_02,5.50,Amendment No. 1 (8-K Sep 23 2026) Covenant Relief Period levels
+max_leverage_relief_2028_q4,5.00,Amendment No. 1
+max_leverage_relief_2029_q1_q2,4.50,Amendment No. 1
+max_leverage_relief_from_2029_09_30,4.25,Amendment No. 1
+min_interest_cover_relief_to_2028_07_02,2.25,Amendment No. 1
+min_interest_cover_relief_from_2029_09_30,3.00,Amendment No. 1
+cost_savings_addback_cap_pct_of_ebitda,0.20,Credit agreement (8-K Aug 21 2025 ex. 10.1) definition of Consolidated EBITDA clause (a)(viii)
+cash_netting_cap_musd,500,Credit agreement definition of Consolidated Funded Indebtedness
+company_stated_leverage_q3_2026,4.5,CFO Q3 2026 call: "4.5x adjusted EBITDA including the pro forma adjustments permitted under our credit agreement"
+company_stated_leverage_q2_2026,4.3,CFO Q3 2026 call
+maturity_2027,76.3,FY2025 10-K debt maturities
+maturity_2028,77.2,FY2025 10-K
+maturity_2029,54.0,FY2025 10-K
+maturity_2030,934.5,FY2025 10-K (Term Loan A and revolver mature Aug 21 2030)
+maturity_thereafter,1377.4,FY2025 10-K (Term Loan B Aug 21 2032)

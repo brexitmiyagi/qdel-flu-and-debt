@@ -1,0 +1,13 @@
+fiscal_quarter,respiratory_musd,covid_musd,point_of_care_musd,source
+2023Q4,174.6,,216.8,Q4 2023 release (8-K 13 Feb 2024)
+2024Q1,137.3,50.2,186.6,Q1 2025 release table (8-K 7 May 2025)
+2024Q2,58.0,18.9,117.1,Q2 2024 release (8-K 31 Jul 2024)
+2024Q3,165.4,72.3,205.6,Q3 2024 and Q3 2025 releases
+2024Q4,143.2,43.5,184.8,Q4 2024 release; COVID from FY2025 release (184.9 FY2024 less 141.4 9M)
+2025Q1,119.8,23.4,170.9,Q1 2025 release (8-K 7 May 2025)
+2025Q2,46.7,9.5,93.0,Q2 2025 release; COVID = FY2025 80.2 less Q1 23.4 Q3 26.9 Q4 20.4
+2025Q3,112.3,26.9,164.6,Q3 2025 release (8-K 5 Nov 2025)
+2025Q4,123.3,20.4,173.1,Q4 2025 release (8-K 11 Feb 2026)
+2026Q1,,,112.8,Q1 2026 release (respiratory not disclosed)
+2026Q2,,,108.2,Q2 2026 release (respiratory not disclosed)
+2026Q3,68.8,,119.6,Q3 2026 release (8-K 3 Nov 2026)

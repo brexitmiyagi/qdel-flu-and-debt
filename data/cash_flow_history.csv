@@ -1,0 +1,75 @@
+item,value_musd,source
+cfo_fy2025,105.2,FY2025 10-K (XBRL NetCashProvidedByUsedInOperatingActivities)
+capex_fy2025,188.2,FY2025 10-K (XBRL PaymentsToAcquirePropertyPlantAndEquipment)
+cfo_9m_2025,-26.7,Q3 2026 10-Q comparative
+capex_9m_2025,143.7,Q3 2026 10-Q comparative
+cfo_q1_2026,-33.0,Q1 2026 10-Q
+capex_q1_2026,34.0,Q1 2026 10-Q
+cfo_6m_2026,-143.6,Q2 2026 10-Q
+capex_6m_2026,59.5,Q2 2026 10-Q
+cfo_9m_2026,-124.0,Q3 2026 10-Q
+capex_9m_2026,80.5,Q3 2026 10-Q
+interest_paid_fy2025,172.4,FY2025 10-K (XBRL InterestPaidNet)
+income_taxes_paid_net_fy2025,-25.4,FY2025 10-K (XBRL IncomeTaxesPaidNet; negative as tagged)
+income_taxes_paid_fy2024,41.6,FY2024 10-K (XBRL IncomeTaxesPaid)
+inventory_increase_9m_2026,188.8,Q3 2026 10-Q (XBRL IncreaseDecreaseInInventories)
+instrument_transfers_fy2025,167.3,FY2025 10-K liquidity section
+instrument_transfers_9m_2026,115.8,Q3 2026 10-Q supplemental
+interest_expense_q3_2026,55.4,Q3 2026 release
+restructuring_charge_q4_2026_guided_low,30.0,Q3 2026 10-Q ("approximately $30 to $35 million in one-time restructuring charges in the fourth quarter of 2026")
+restructuring_charge_q4_2026_guided_high,35.0,Q3 2026 10-Q
+china_revenue_9m_2026,180.2,Q3 2026 10-Q segment note
+china_revenue_9m_2025,243.0,Q3 2026 10-Q segment note
+china_revenue_q3_2026,48.9,Q3 2026 10-Q segment note
+china_revenue_q3_2025,84.6,Q3 2026 10-Q segment note
+china_segment_ebitda_9m_2026,58.7,Q3 2026 10-Q segment note
+china_segment_ebitda_9m_2025,108.2,Q3 2026 10-Q segment note
+total_revenue_9m_2026,1869.6,Q3 2026 10-Q
+total_revenue_9m_2025,2006.6,Q3 2026 10-Q
+treasury_10y_2026_12_18,4.98,US Treasury daily par yield curve
+damodaran_implied_erp_2026_12_01,4.62,Damodaran home page (trailing 12 month with adjusted payout)
+qdel_beta_24m,1.37,Seeking Alpha metrics (beta24) 2026-12-21
+qdel_beta_60m,0.89,Seeking Alpha metrics (beta60) 2026-12-21
+sofr_2026_12_17,4.17,New York Fed SOFR (markets.newyorkfed.org)
+consensus_ebitda_fy2026,535.2,Seeking Alpha estimates (ebitda_consensus_mean) 2026-12-17
+consensus_ebitda_fy2027,527.8,Seeking Alpha estimates (ebitda_consensus_mean) 2026-12-17
+nonrecurring_ex_restructuring_cloud_fy2025,14.0,Q4 2025 release (EU MDR 0.7 + legal 9.4 + other 6.4 - gain 2.5)
+nonrecurring_ex_restructuring_cloud_9m_2026,42.4,Q3 2026 release (employee comp 13.7 + tax indemnification 3.3 + EU MDR 1.6 + investment loss 9.0 + amendment fees 0.5 + other 14.3)
+rpa_sale_accounting,1,Ortho Clinical Diagnostics Holdings plc FY2021 10-K: transfers under the RPA "accounted for as a sale" reducing receivables
+wc_ex_inventory_fy2023,16.7,FY2025 10-K cash flow statement 2023 column (receivables 160.0; prepaid -26.9; payables 3.0; payroll -53.9; tax payable -59.6; other liabilities -5.9)
+wc_ex_inventory_fy2024,-24.6,FY2025 10-K cash flow statement 2024 column (receivables 5.4; prepaid -9.5; payables -23.4; payroll 35.0; tax payable -9.5; other liabilities -22.6)
+noncash_in_nonrecurring_fy2025,-2.5,Q4 2025 release (gain on investments)
+noncash_in_nonrecurring_9m_2026,9.0,Q3 2026 release (loss on investments)
+cloud_amortisation_fy2025,27.0,Q4 2025 release
+cloud_amortisation_9m_2026,26.3,Q3 2026 release
+term_loans_fair_value_pct_par_q3_2026,95.8,Q3 2026 10-Q (fair value 2534.1 vs carrying 2644.7; Level 2)
+shares_short_2026_11_30,17.19398,Seeking Alpha metrics (shares_short) and Equibles (FINRA settlement 2026-11-30); millions
+short_pct_float_sa,27.55,Seeking Alpha metrics 2026-12-21
+days_to_cover,6.3,Seeking Alpha metrics and Equibles (settlement 2026-11-30)
+fcf_h1_2025,-74.9,SEC XBRL: CFO 6M 2025 18.8 less capex 93.7
+fcf_h2_2025,-8.1,SEC XBRL: FY2025 CFO 105.2 less 18.8; capex 188.2 less 93.7
+fcf_h1_2026,-203.1,SEC XBRL: CFO 6M 2026 -143.6 less capex 59.5
+shares_outstanding_2026_10_28,68.612588,Q3 2026 10-Q cover (dei EntityCommonStockSharesOutstanding)
+insider_open_market_trades_since_2026_02_14,0,EDGAR Form 4 filings 2026-02-14 to 2026-12-21: only grants (A); option and unit vesting (M) and tax withholding (F); no P or S codes
+rpa_domestic_cap,175.0,Sixth Amendment to the RPA (May 1 2026) as disclosed with Amendment No. 1; usage never disclosed
+cost_to_borrow_pct_2026_12_03,0.51,ORTEX free view (as of 2026-12-03; short interest 23.57% of free float; 5.8 days to cover); utilisation not shown
+qdel_equity_vol_annualised_2026,0.951,prices_2026.csv daily log returns Jan 2 - Dec 18 2026 x sqrt(252)
+gross_debt_q3_2026,2982.1,Q3 2026 10-Q debt note (TLA 1205.6 + TLB 1439.1 + revolver 315.0 + other 22.4)
+consensus_ebitda_2028,542.2,Seeking Alpha estimates API 2026-12-21 (revenue estimates from 2 analysts; 2027 527.8)
+consensus_revenue_2028,2559.4,Seeking Alpha estimates API 2026-12-21
+swaps_expiring_2030,800.0,Q3 2026 10-Q derivative table (five swaps at 3.6275% fixed expiring Aug 22 2030)
+swaps_expiring_2032,800.0,Q3 2026 10-Q derivative table (five swaps at 3.7435% fixed expiring Aug 16 2032)
+integration_cloud_cash_fy2023,47.0,Q4 2023 release adjusted free cash flow footnote ("$47 million of integration-related cloud computing implementation costs")
+customer_leased_instruments_gross_fy2025,906.2,FY2025 10-K property plant and equipment note (728.1 at FY2024; useful life 3-8 years)
+interest_expense_fy2025,177.6,FY2025 10-K (also forensics.csv)
+tla_interest_q3_2026,18.9,Q3 2026 10-Q interest table
+tlb_interest_q3_2026,27.9,Q3 2026 10-Q interest table
+term_loan_a_q3_2026,1205.6,Q3 2026 10-Q debt note
+term_loan_b_q3_2026,1439.1,Q3 2026 10-Q debt note
+loan_mark_oct_2026,87.2,N-PORT Oct 31 2026 (Goldman Sachs Multi-Manager Non-Core Fixed Income: TLA 87.0 / TLB 87.45; one fund)
+north_america_revenue_fy2025,1488.9,Q4 2025 release (regional revenue table)
+instrument_transfers_fy2023,154.6,FY2025 10-K supplemental cash flow
+instrument_transfers_fy2024,148.9,FY2025 10-K supplemental cash flow
+labs_ih_revenue_fy2023,1937.8,Q4 2024 release (Labs 1425.4 + Immunohematology 512.4)
+labs_ih_revenue_fy2024,1949.2,Q4 2025 release comparatives (Labs 1427.2 + Immunohematology 522.0)
+labs_ih_revenue_fy2025,2049.5,Q4 2025 release (Labs 1505.7 + Immunohematology 543.8)

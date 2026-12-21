@@ -1,0 +1,9 @@
+ticker,name,ev_ebitda_ttm,ev_ebitda_fwd,market_cap_bn,source_date
+QDEL,QuidelOrtho,7.65,6.56,0.561,SA valuation page 2026-12-18 close
+ABT,Abbott,18.28,15.74,181.73,SA valuation page 2026-12-18 close
+BDX,Becton Dickinson,13.33,12.54,56.48,SA valuation page 2026-12-18 close
+DHR,Danaher,22.55,22.22,164.04,SA valuation page 2026-12-18 close
+QGEN,Qiagen,14.40,13.83,10.00,SA valuation page 2026-12-18 close
+RVTY,Revvity,21.94,22.14,17.64,SA valuation page 2026-12-18 close
+BMXMF,bioMerieux,9.59,10.82,11.75,SA valuation page 2026-12-18 close
+BIO,Bio-Rad,22.87,24.40,9.70,SA valuation page 2026-12-18 close (EBITDA distorted by Sartorius stake; excluded from median)

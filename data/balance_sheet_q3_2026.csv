@@ -1,0 +1,25 @@
+item,musd,source
+term_loan_a,1205.6,Q3 2026 10-Q debt note
+term_loan_b,1439.1,Q3 2026 10-Q debt note
+revolver_drawn,315.0,Q3 2026 10-Q debt note
+other_borrowings,22.4,Q3 2026 10-Q debt note (5.3 short-term + 17.1 long-term)
+cash,166.4,Q3 2026 10-Q balance sheet
+revolver_available,367.0,Q3 2026 10-Q liquidity table
+term_loans_fair_value,2534.1,Q3 2026 10-Q
+term_loans_carrying_ex_costs,2644.7,Q3 2026 10-Q
+tlb_interest_q3,27.9,Q3 2026 10-Q interest table
+tla_interest_q3,18.9,Q3 2026 10-Q interest table
+shares_outstanding_m,68.612588,10-Q cover (28 Oct 2026) via XBRL dei
+price_dec18,8.17,Seeking Alpha quote 4:00 PM 12/18/26
+company_stated_net_leverage,4.5,CFO on the Q3 2026 call (pro forma per credit agreement)
+max_leverage_covenant,5.5,Amendment No. 1 (8-K 23 Sep 2026) through 2 Jul 2028
+min_interest_coverage,2.25,Amendment No. 1 (8-K 23 Sep 2026) through 2 Jul 2028
+fy2026_revenue_guide_low,2520,Q3 2026 release
+fy2026_revenue_guide_high,2540,Q3 2026 release
+fy2026_ebitda_guide_low,540,Q3 2026 release
+fy2026_ebitda_guide_high,545,Q3 2026 release
+poc_revenue_2025,601.6,FY2025 quarterly POC (170.9+93.0+164.6+173.1); FT via SA news 27 Jun 2026 says ~$601.6M
+poc_reported_sale_value,1500,FT via Seeking Alpha news 27 Jun 2026
+restructuring_savings_2027,80,Q3 2026 release
+china_ebitda_9m2026,58.7,Q3 2026 10-Q segment table
+china_revenue_9m2026,180.2,Q3 2026 10-Q segment table

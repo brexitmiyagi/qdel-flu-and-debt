@@ -1,0 +1,6 @@
+company,what_is_disclosed,latest_value_musd,period_end,accession,source
+Becton Dickinson,receivables derecognized (XBRL TransferOfFinancialAssetsAccountedForAsSalesAmountDerecognized) in each 10-Q and 10-K,93.0,2026-09-30,0000010795-26-000039,SEC XBRL companyconcept
+Embecta,"""$167.2 million of trade receivables were sold during the nine months ended June 30, 2026, resulting in derecognition""",167.2,2026-06-30,0001872789-26-000033,Embecta 10-Q text and XBRL
+Organon,receivables derecognized (same XBRL tag) in each 10-Q and 10-K,212.0,2026-09-30,0001821825-26-000004,SEC XBRL companyconcept
+Integer Holdings,receivables sold year to date (same XBRL tag) in each 10-Q and 10-K,124.2,2026-10-02,0001114483-26-000031,SEC XBRL companyconcept
+QuidelOrtho,"limit and terms in the FY2025 10-K liquidity section, not in the notes; described in the 10-Qs through Q3 2023 and in none of the nine since; the May 2026 increase to $175m appears as a defined term in the September 2026 credit amendment",,2026-09-27,,search of every 10-Q and 10-K since the merger

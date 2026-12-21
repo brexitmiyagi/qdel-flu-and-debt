@@ -1,0 +1,19 @@
+ticker,ev_ebitda_ttm,ev_ebitda_fwd,tev_m,market_cap_m,net_debt_m,net_debt_to_ttm_ebitda,source
+QDEL,7.65,6.56,3510,561,2950,6.43,Seeking Alpha metrics 2026-12-21 (Dec 18 close values)
+ABT,18.28,15.74,209469,181733,27140,2.37,Seeking Alpha metrics 2026-12-21
+DHR,22.55,22.22,186154,164042,22100,2.68,Seeking Alpha metrics 2026-12-21
+BAX,10.98,9.47,20127,13322,6832,3.73,Seeking Alpha metrics 2026-12-21
+RVTY,21.94,22.14,19817,17645,2172,2.40,Seeking Alpha metrics 2026-12-21
+LH,15.99,14.35,37488,30886,6586,2.81,Seeking Alpha metrics 2026-12-21
+DGX,15.27,15.05,35903,29904,5600,2.38,Seeking Alpha metrics 2026-12-21
+BDX,13.33,12.54,72624,56475,16149,2.96,Seeking Alpha metrics 2026-12-21
+TFX,16.57,15.02,7820,6558,1262,2.67,Seeking Alpha metrics 2026-12-21
+QGEN,14.40,13.83,10816,10001,815,1.09,Seeking Alpha metrics 2026-12-21
+IART,8.64,8.54,2745,1053,1691,5.32,Seeking Alpha metrics 2026-12-21
+BRKR,19.59,16.68,10788,9113,1618,2.94,Seeking Alpha metrics 2026-12-21
+HAE,19.02,15.00,6919,6058,861,2.37,Seeking Alpha metrics 2026-12-21
+DXCM,19.41,17.48,29094,29519,-425,-0.28,Seeking Alpha metrics 2026-12-21
+BMXMF,9.59,10.82,11503,11753,-269,-0.22,Seeking Alpha metrics 2026-12-21
+AVTR,13.21,12.57,12516,9297,3220,3.40,Seeking Alpha metrics 2026-12-21
+NVST,10.00,9.90,4163,3734,429,1.03,Seeking Alpha metrics 2026-12-21
+EMBC,5.91,5.58,1700,417,1283,4.46,Seeking Alpha metrics 2026-12-21
