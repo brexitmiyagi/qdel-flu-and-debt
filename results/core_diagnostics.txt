@@ -1,0 +1,12 @@
+9M revenue, $m                       2025     2026   change
+Labs                               1116.5   1089.2    -2.4%
+Immunohematology                    402.8    414.5    +2.9%
+Donor screening (Grifols exit)       40.8     13.5   -66.9%
+Point of Care                       428.5    340.6   -20.5%
+Molecular                            18.0     11.8   -34.4%
+Total                              2006.6   1869.6    -6.8%
+China (all businesses)              243.0    180.2   -25.8%
+China segment adjusted EBITDA       108.2     58.7   -45.7%
+Total less China, POC, donor       1294.3   1335.3    +3.2%   (China includes a little POC, so this is approximate)
+Q3 China revenue 84.6 -> 48.9 (-42%)
+China segment EBITDA margin 44.5% -> 32.6% (9M)

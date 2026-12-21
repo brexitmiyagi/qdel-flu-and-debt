@@ -1,0 +1,56 @@
+Combo revenue 80.5-106.2. The hit comes from customer_paths.py (three paths, timing included):
+  fiscal 2027 hit 26.3-45.7, mid 36.0; steady state mid 31.9; 2027 revenue lost 55.0
+
+2027 EBITDA bridge:
+  2026E adjusted EBITDA (guide midpoint)           542.5
+  Savings landing in 2027 (60-75% of $80m)          54.0
+  Core Labs and IH growth                           20.0
+  China pricing                                    -29.0
+  Extra week in 2026 not repeating                 -11.0
+  Donor screening run-off (Grifols)                -10.0
+  Combo replaced, three paths (midpoint)           -36.0
+  2027E                                            530.5
+  range 514.8 to 546.2
+
+Vs consensus (Seeking Alpha, Dec 2026): 2027 revenue mine 2378 vs 2490 (-112); 2027 EPS mine 0.54 vs 0.70 (range 0.61-0.8), -22%
+  consensus EPS implies 2027 EBITDA of about 545 on the same bridge; mine 531, gap -14
+
+Cross-check at 6.4x (not the target): 2027E 530.5 less net debt 2815.7 = $8.45 a share (+3% vs $8.17)
+  range at 6.04x-6.84x on the 2027E range 514.8-546.2: $4.28 to $13.42
+  each $10m of EBITDA = $0.93; each half turn = $3.87
+  the market today: 6.36x my 2027E
+  bull (510(k) accepted, full savings) 602.5 -> $15.16; bear (no savings, harsh paths hit 51.6) 470.9 -> $2.89
+
+Sum of the parts on 2027E:
+  POC margin 30%: Core EBITDA 393 x 8 = 3,143 (net debt 2,816); POC 138 x 7.0 -> equity $18.82
+  POC margin 30%: Core EBITDA 393 x 8 = 3,143 (net debt 2,816); POC 138 x 8.3 -> equity $21.42
+  POC margin 30%: Core EBITDA 393 x 9 = 3,536 (net debt 2,816); POC 138 x 7.0 -> equity $24.54
+  POC margin 30%: Core EBITDA 393 x 9 = 3,536 (net debt 2,816); POC 138 x 8.3 -> equity $27.15
+  POC margin 30%: Core EBITDA 393 x 10 = 3,929 (net debt 2,816); POC 138 x 7.0 -> equity $30.27
+  POC margin 30%: Core EBITDA 393 x 10 = 3,929 (net debt 2,816); POC 138 x 8.3 -> equity $32.88
+  POC margin 40%: Core EBITDA 347 x 8 = 2,776 (net debt 2,816); POC 183 x 7.0 -> equity $18.15
+  POC margin 40%: Core EBITDA 347 x 8 = 2,776 (net debt 2,816); POC 183 x 8.3 -> equity $21.62
+  POC margin 40%: Core EBITDA 347 x 9 = 3,124 (net debt 2,816); POC 183 x 7.0 -> equity $23.21
+  POC margin 40%: Core EBITDA 347 x 9 = 3,124 (net debt 2,816); POC 183 x 8.3 -> equity $26.68
+  POC margin 40%: Core EBITDA 347 x 10 = 3,471 (net debt 2,816); POC 183 x 7.0 -> equity $28.26
+  POC margin 40%: Core EBITDA 347 x 10 = 3,471 (net debt 2,816); POC 183 x 8.3 -> equity $31.74
+  The reported $1.5bn POC price was 2.49x 2025 POC revenue; at 30-40% margins on LTM POC revenue that is 7.3x to 9.7x EBITDA
+
+Leverage on 2027E EBITDA, net debt flat (cap 5.50x; company basis adds ~86m of EBITDA):
+  savings realised ->     0%    50%    75%   100%
+  combo hit  26.3     5.67   5.25   5.06   4.89
+  combo hit  36.0     5.79   5.35   5.15   4.97
+  combo hit  45.7     5.91   5.45   5.25   5.06
+
+Base-case end-2027 leverage on reported EBITDA, debt flat: 5.31x
+
+Value per share: EV/EBITDA multiple x 2027E EBITDA (bear, range low, base, range high, bull; rounded to $m)
+  EBITDA ->     471     528     544     560     603
+   5.50x      -3.28    1.29    2.57    3.85    7.30
+   6.04x       0.42    5.44    6.85    8.26   12.04
+   6.40x       2.90    8.21    9.71   11.20   15.21
+   6.84x       5.92   11.60   13.19   14.79   19.08
+   7.50x      10.45   16.68   18.43   20.18   24.88
+
+Peer forward EV/EBITDA median 14.79x; QDEL 6.56x
+Credit: Term Loan B is SOFR + 4.00% (Aug 2025 8-K), about 7.8% annualised in Q3 2026 (10-Q); term loans carried at a fair value of 95.8% of par (10-Q).

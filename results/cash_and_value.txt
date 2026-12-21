@@ -1,0 +1,192 @@
+1. Adjusted EBITDA to free cash flow, $m (ties to the cash flow statement)
+
+  FY2025
+    Adjusted EBITDA                                                   597.0   start
+    Interest expense                                                 -177.6   recurring
+    Tax (provision, deferred, payable change)                          23.9   recurring
+    Stock pay (expensed in adjusted EBITDA, no cash)                   45.9   recurring
+    Cash part of charges left out of adjusted EBITDA                 -217.4   one-off
+    Grifols termination paid                                            0.0   one-off
+    Other non-cash                                                      0.9   recurring
+    Instruments built and placed (inventory moved to fixed assets)   -167.3   recurring
+    Other inventory                                                    19.0   working capital
+    Receivables                                                      -117.5   working capital
+    Payables                                                           40.0   working capital
+    Accrued payroll                                                     0.9   working capital
+    Other liabilities (accruals, deferred revenue)                     92.0   working capital
+    Prepaid and other assets                                          -34.6   working capital
+    = operating cash flow                                             105.2
+    capex                                                            -188.2
+    = free cash flow                                                  -83.0
+    recurring engine (EBITDA less interest, tax, instruments and capex, plus stock pay)   134.6; one-offs and working capital  -217.6
+    recurring engine with stock pay counted as a cost    88.7
+
+  9M 2026
+    Adjusted EBITDA                                                   386.0   start
+    Interest expense                                                 -161.2   recurring
+    Tax (provision, deferred, payable change)                         -11.3   recurring
+    Stock pay (expensed in adjusted EBITDA, no cash)                   34.7   recurring
+    Cash part of charges left out of adjusted EBITDA                  -58.3   one-off
+    Grifols termination paid                                          -25.0   one-off
+    Other non-cash                                                      2.9   recurring
+    Instruments built and placed (inventory moved to fixed assets)   -115.8   recurring
+    Other inventory                                                   -73.0   working capital
+    Receivables                                                        40.4   working capital
+    Payables                                                          -19.5   working capital
+    Accrued payroll                                                   -45.6   working capital
+    Other liabilities (accruals, deferred revenue)                    -91.9   working capital
+    Prepaid and other assets                                           13.6   working capital
+    = operating cash flow                                            -124.0
+    capex                                                             -80.5
+    = free cash flow                                                 -204.5
+    recurring engine (EBITDA less interest, tax, instruments and capex, plus stock pay)    54.8; one-offs and working capital  -259.3
+    recurring engine with stock pay counted as a cost    20.1
+
+  Optimization Plan: about $100.0m of charges through 2027, $36.7m incurred to date; new program $30-35m in Q4 2026. Deferred revenue recognised from the opening balance in 9M 2026: $33.1m (revenue with no cash).
+
+2. 2027E free cash flow, line by line ($m)
+    Adjusted EBITDA (model.py)                                                                     530.5
+    Interest paid (Q3 2026 expense 55.4 a quarter less ~5.2 a year of non-cash debt costs)        -216.4
+    Tax                                                                                            -15.0
+    Stock pay (no cash; charged separately in the valuation)                                        45.0
+    Charges outside adjusted EBITDA (rest of the Optimization Plan, about $63m, plus ~$15m of other items)   -60.0
+    Grifols, second of three years                                                                 -20.0
+    Other non-cash                                                                                   0.0
+    Instruments built and placed (FY2025 167.3; 2026 run-rate ~154)                               -150.0
+    Other inventory (finished goods 358.2 at Sep 27 vs 289.0 at Dec 2025)                           25.0
+    Receivables                                                                                      0.0
+    Payables, payroll, other liabilities (deferred revenue keeps running off)                      -30.0
+    Prepaid and other assets (cloud implementation spend)                                          -10.0
+    Capex (2026 run-rate)                                                                         -115.0
+    = 2027E free cash flow                                                                         -15.9
+    = reported free cash flow; recurring engine with stock pay as a cost 34.1, stock pay 45.0, drag -95.0
+
+3. Quarters (2026 seasonality: Q1 -67.0, Q2 -136.1, Q3 -1.4, Q4 2025 87.4; shifted +25.3 a quarter)
+   quarter    FCF   liquidity  net debt  LTM adj EBITDA  covenant lev  cap   adj EBITDA that breaks the cap
+   Q4 2026     40.0      554.3    2775.7           542.5        4.42x 5.50x        418.7
+   Q1 2027    -41.7      493.5    2817.4           540.1        4.50x 5.50x        426.3
+   Q2 2027   -110.8      363.6    2928.2           537.3        4.70x 5.50x        446.4
+   Q3 2027     23.9      368.4    2904.3           534.0        4.68x 5.50x        442.0
+   Q4 2027    112.7      462.0    2791.6           530.5        4.53x 5.50x        421.6
+   the 20% cap allows up to 106m of add-backs on 531m; the CFO's 4.5x implies about 86m in use
+
+Interest path (debt flat at 2982m, Q3 run-rate 216.4, 2030 swap roll-off at SOFR 4.17%): 216.4, 216.4, 216.4, 218.0, 220.7
+2028 EBITDA points: low 530.5 (2027 flat), central 542.2 (Street), high 580.6 (my bridge)
+
+Items the company calls non-recurring, by year ($m; cash lines only count toward the floor)
+   Employee compensation charges                       3.2    0.0    5.6    0.0   13.7   not every year
+   Tax indemnification expense                         0.3   12.6    0.0    0.0    3.3   not every year
+   EU medical device regulation transition costs       1.5    2.5    2.0    0.7    1.6   recurring, 2026 rate 2.1
+   Legal accrual                                       0.0    0.0    0.0    9.4    0.0   not every year
+   Credit agreement amendment fees                     0.0    0.0    4.0    0.0    0.5   not every year
+   Other adjustments                                   0.6    1.7    4.0    6.4   14.3   recurring, 2026 rate 19.1
+   Loss (gain) on investments                          5.8    3.6   -0.7   -2.5    9.0   not every year
+   recurring total 21.2. Employee compensation charges (13.7 in 9M 2026, 18.3 a year) fail the rule; counting them would add 18.3
+
+Restructuring, integration and other charges: cash-type lines 113.5 of 267.4 in 2025 (42%), 15.9 of 24.1 in 9M 2026 (66%)
+   (SEC XBRL PaymentsForRestructuring, 0.4 in 2025 and 4.2 in 9M 2026, covers only the severance reserve)
+   if programs keep coming at the 2026 pace: 15.9 + Q4 program 32.5 x 66% = 37.3m of cash a year
+Central floor: recurring items 21.2 + working capital 4.0 + half of cloud 17.5 + half of restructuring 18.7 = 61m
+
+4. Free cash flow to 2031 and the covenant step-downs (net debt starts after Q4 2026)
+   central                            FCF    -16     -0     23     31     32   covenant leverage end-2028 4.44x (cap 5.00x), end-2029 4.31x (cap 4.25x from Sep 2029)
+   no fix (2025 level)                FCF   -139   -137   -134   -126   -125   covenant leverage end-2028 4.86x (cap 5.00x), end-2029 4.96x (cap 4.25x from Sep 2029)
+   management case                    FCF    -16     74     99    107    109   covenant leverage end-2028 4.08x, end-2029 3.85x
+   2030 maturities 934.5m (TLA and revolver, Aug 2030), after 207.5m of 2027-2029 amortisation
+
+5. Equity value on its own cash flow (stock pay charged as a cost), 10.7% cost of equity (10y 4.98% + Blume-adjusted beta 1.25 (raw 1.37) x ERP 4.62%), 2% growth after 2031, debt held at today's size
+   central (Street 2028 EBITDA, central drag 61m): -3.18 a share; equity cash flow 2027-2031 -61, -46, -22, -15, -13
+   management case (my 2028 bridge 581, programs stop, cloud was integration): +7.85
+   2025 drag repeats: -28.52
+   the stub: market value 561m against net debt 2816m; equity is 17% of enterprise value, so a 1% move in EV is 6.0% of the equity
+   enterprise value the central cash flow supports: 2597m, 4.90x 2027E EBITDA, against 6.36x in the market
+   2028 EBITDA that makes $8.17 fair: 617m central drag; 583m friendliest drag; 651m harshest; 634m at 13%; 606m at the 60-month beta (9.3%)
+   Street 2028: 542.2m; my bridge 580.6m; 2026 guide went 650 -> 622.5 -> 550 -> 542.5 (midpoints, Feb to Nov)
+   Grid: value per share before the zero floor, 2028 EBITDA (rows) x steady drag from 2028 (columns)
+   2028 EBITDA        25       43       61       79       98
+         530.5      0.24    -2.34    -4.92    -7.49   -10.21
+         542.2      2.02    -0.56    -3.13    -5.71    -8.43
+         560.0      4.73     2.16    -0.42    -3.00    -5.72
+         580.6      7.87     5.29     2.72     0.14    -2.58
+         600.0     10.83     8.25     5.67     3.10     0.38
+         620.0     13.87    11.30     8.72     6.15     3.43
+         650.0     18.45    15.87    13.29    10.72     8.00
+   central with required amortisation paid from cash flow: -3.68
+   POC sale at $1280m, POC margin 30% (EBITDA 138m, worth 876m at the stock's 6.36x): +5.89 a share before tax and fees
+   POC sale at $1280m, POC margin 40% (EBITDA 183m, worth 1168m at the stock's 6.36x): +1.64 a share before tax and fees
+   POC sale at $1500m, POC margin 30% (EBITDA 138m, worth 876m at the stock's 6.36x): +9.10 a share before tax and fees
+   POC sale at $1500m, POC margin 40% (EBITDA 183m, worth 1168m at the stock's 6.36x): +4.84 a share before tax and fees
+   (A cash flow value below zero means the equity is an option on EBITDA recovering; I don't put a number on the option.)
+
+6. Receivables purchase agreement: domestic cap $175m (usage never disclosed). If full, that funding sits outside net debt: $2.55 a share, 31% of the market value.
+   free cash flow by half: 2025 H1 -74.9, H2 -8.1; 2026 H1 -203.1, Q3 -1.4, Q4E 40.0
+   2027E keeps 2026's quarterly shape and lifts each quarter by +25.3m: H1 -152.5, H2 136.6, year -15.9
+
+   Peers on Seeking Alpha (Dec 18 close): forward EV/EBITDA and net debt to trailing EBITDA
+     QDEL      6.56x   6.43x
+     IART      8.54x   5.32x
+     EMBC      5.58x   4.46x
+     BAX       9.47x   3.73x
+     AVTR     12.57x   3.40x
+     BDX      12.54x   2.96x
+     BRKR     16.68x   2.94x
+     LH       14.35x   2.81x
+     DHR      22.22x   2.68x
+     TFX      15.02x   2.67x
+     RVTY     22.14x   2.40x
+     DGX      15.05x   2.38x
+     ABT      15.74x   2.37x
+     HAE      15.00x   2.37x
+     QGEN     13.83x   1.09x
+     NVST      9.90x   1.03x
+     BMXMF    10.82x  -0.22x
+     DXCM     17.48x  -0.28x
+   peer median 14.35x forward, 2.67x leverage
+   term loan marks in fund filings (N-PORT): 2026-08-31 Term Loan A 96.00; 2026-08-31 Term Loan (B) 96.77; 2026-09-30 Term Loan A 95.00; 2026-09-30 Term Loan A 95.00; 2026-09-30 Term Loan (B) 93.60; 2026-09-30 Term Loan (B) 93.60; 2026-10-31 Term Loan A 87.00; 2026-10-31 Term Loan (B) 87.45
+   borrow: 0.51% a year (ORTEX, Dec 3); utilisation not available to me
+
+7. Four business drivers and the cost of equity, each on a sourced range, everything else central (value per share before the zero floor)
+   2028 EBITDA: 2027 flat / my bridge                           -4.96 to   +2.67  (swing 7.63)
+   SOFR +/-1 point on unhedged debt                             -6.26 to   -0.11  (swing 6.15)
+   Restructuring cash: programs keep coming / stop              -5.86 to   -0.51  (swing 5.34)
+   Cloud spend: 2026 amortisation rate / all integration        -5.69 to   -0.67  (swing 5.02)
+   Cost of equity: 13% / 9.3% (60-month beta)                   -2.73 to   -3.62  (swing -0.89)
+   81 combinations: 3 above $8.17, 28 above zero, best +10.92, worst -13.22
+
+8. Whole-business valuation: free cash flow to the firm (adds back interest, charges stock pay), WACC, 2% growth after 2031, less net debt 2816m
+   cost of debt 7.26% (cash interest / gross debt); loans at 87.2 imply yields of about 10.2% (Term Loan A) and 10.3% (Term Loan B), against coupons of 6.3% and 7.8%
+   WACC 7.88% (equity 561m at 10.7%, debt 2600m at market at 7.26%); with the 2030 maturity repriced to the loan yield, cost of debt 8.50% and WACC 8.90%
+   WACC that makes $8.17 fair in the central case: 7.58%
+   case                                                                  7.50%    7.88%    8.50%    8.90%    9.50%
+   central (Street 2028, central drain)                                   8.91     5.66     1.10    -1.38    -4.62
+   management case (my bridge, programs stop, cloud was integration)     26.96    22.51    16.24    12.84     8.39
+   Street 2028, harshest drain                                            0.45    -2.23    -6.00    -8.04   -10.72
+   2027 flat, central drain                                               5.99     2.95    -1.34    -3.67    -6.72
+   enterprise value against net debt of 2816m at my WACC: central 3204m; management case 4360m; Street 2028, harshest drain 2663m; 2027 flat, central drain 3018m
+   central +5.66, management case +22.51, central with the refinancing -1.38; $8.17 is fair at a 15% chance of the management case
+   2028 EBITDA that makes $8.17 fair: 553m central; 519m friendliest drain; 587m harshest; 591m with the refinancing (Street 542m from 2 analysts)
+   grid: value per share by 2028 EBITDA (rows) and WACC (columns), central drain; "below debt" where enterprise value is less than net debt
+     530.5      5.98     2.94    -1.35    -3.67
+     542.2      8.91     5.66     1.10    -1.38
+     560.0     13.35     9.81     4.83     2.12
+     580.6     18.50    14.61     9.14     6.17
+     600.0     23.34    19.13    13.20     9.98
+     620.0     28.34    23.79    17.39    13.92
+   facility usage     0m counted as debt: central +5.66, management +22.51, central with the refinancing -1.38
+   facility usage    23m counted as debt: central +5.33, management +22.17, central with the refinancing -1.71
+   facility usage   100m counted as debt: central +4.21, management +21.05, central with the refinancing -2.83
+   facility usage   150m counted as debt: central +3.48, management +20.32, central with the refinancing -3.56
+   2028 EBITDA that makes $8.17 fair with 100m of facility usage as debt: 559m; with 150m: 562m
+   cross-check, the equity-only method from section 5: central -3.18, management +7.85
+
+9. HOLD. With 23m of facility usage as debt: central +5.33, management +22.17, refinancing -1.71 (counted at 0.00).
+   weights 60/20/20: weighted value $7.63 (-7% against $8.17). $8.17 needs a 23% chance of the management case with 20% on refinancing.
+   usage counted as debt against the weighted value: $0m $7.90, $23m $7.63, $50m $7.32, $100m $6.73, $150m $6.15
+   refinancing case given $2.00 of option value instead of zero: weighted $8.03
+   refinancing case given $2.50 of option value instead of zero: weighted $8.13
+   refinancing case given $3.00 of option value instead of zero: weighted $8.23
+   other weights 50%/25%/25%: $8.21
+   other weights 50%/30%/20%: $9.32
+   other weights 40%/40%/20%: $11.00
+   12-month path: February (Q4 cash, receivable days, the 2027 guide and any third program), August (H1 2027 FCF, base -152m)
+   swaps: $800m at 3.6275% expire Aug 22 2030 and $800m at 3.7435% on Aug 16 2032; at SOFR of 4.17% the 2030 roll-off costs about $4.3m a year

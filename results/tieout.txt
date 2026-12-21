@@ -1,0 +1,50 @@
+Valuation
+   ok  Street case, $ a share: 5.33
+   ok  management case: 22.17
+   ok  weighted, refinancing at zero: 7.63
+   ok  weighted, refinancing at $2.50: 8.13
+   ok  chance of the management case at $8.17, %: 23
+   ok  50/25/25: 8.21
+   ok  50/30/20: 9.32
+   ok  facility full at $150m: 6.15
+   ok  WACC, %: 7.9
+   ok  2028 EBITDA, Street: 542
+   ok  2028 EBITDA, my bridge: 581
+   ok  2027 EBITDA: 531
+   ok  $10m of 2028 EBITDA, $ a share: 2.3
+   ok  equity value, $m: 561
+   ok  net debt, $m: 2816
+   ok  central drain, $m: 61
+   ok  covenant leverage at end-2029: end-2029 4.31x
+   ok  lowest liquidity: 363.6
+   ok  first-half 2027 cash: base -152m
+Facility
+   ok  receivable days, Q1 2023 to Q2 2025: 36.6
+   ok  gap, second half of 2022, $m: 70
+   ok  gap, Q1 2023 to Q2 2025: 150
+   ok  gap since Q3 2025: 25
+   ok  gap, Q3 2026: 3
+   ok  gap, Q1 2023: 243
+   ok  cash from receivables, Q1 2023: 187
+   ok  cash from receivables, Q3 2025: -113
+   ok  baseline: = 55.7 days
+   ok  Bio-Rad: avg  65.6
+   ok  Becton Dickinson: avg  46.9
+   ok  Ortho in the quarter it started: = 89m
+Business and loans
+   ok  growth outside China, Point of Care and donor screening: +3.2%
+   ok  Point of Care: -20.5%
+   ok  China: -25.8%
+   ok  combo revenue lost in 2027, $m: 55
+   ok  Point of Care sale at $1.5bn, 30% margin: +9.10 a share
+   ok  at 40%: +4.84 a share
+   ok  at $1.28bn, 40%: +1.64 a share
+   ok  sale multiple: 2.49x
+   ok  2026 EBITDA guide cut, $m: 107.5
+   ok  Goldman fund, Term Loan B, January: 99.38
+   ok  Goldman fund, Term Loan B, July: 99.02
+   ok  Goldman fund, Term Loan B, October: 87.45
+   ok  MassMutual fund, Term Loan B, June: 98.25
+   ok  MassMutual fund, Term Loan B, September: 93.60
+
+45 numbers checked, all match.

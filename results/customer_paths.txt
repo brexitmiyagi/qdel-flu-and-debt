@@ -1,0 +1,14 @@
+Clinic, per Medicare patient (2025 office rates; 87812 is a 2026 national limit):
+  combo: costs $39.38, pays $69.47, keeps $30.09
+  two Sofia cassettes: cost $60.98, pay $62.75 (87400 x2 + 87426), keep $1.77
+  Sofia flu alone: costs $34.86, pays $27.64, keeps $-7.22  <- negative at list, so list is above what clinics pay
+  QuickVue: costs ~$11, pays $74.48 (87812), keeps ~$63.48
+QuidelOrtho, per patient at Fisher prices: two cassettes bring in 1.55x the combo, flu cassette alone 0.89x
+
+EBITDA hit, $m (combo revenue $80.5-106.2m)
+case                      steady state (2028)      fiscal 2027   Q4 2026 pull-forward revenue
+friendly (50/40/10)       10.5 to  28.2 (mid 19.4)   14.3 to  36.7        8.2 to  25.3
+base (25/55/20)           23.7 to  40.0 (mid 31.9)   26.3 to  45.7        8.2 to  25.3
+harsh (10/65/25)          31.6 to  46.9 (mid 39.2)   33.3 to  50.9        8.2 to  25.3
+
+Base case: steady-state hit 31.9, fiscal 2027 hit 26.3 to 45.7 (mid 36.0); 2027 revenue lost about 55.0

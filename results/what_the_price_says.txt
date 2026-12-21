@@ -1,0 +1,24 @@
+Part 1. Close-to-close moves
+window                                                                                    QDEL   peers     XLV QDEL-peers
+Point of Care sale talk reported 06-26>06-29                                            +32.2%   -1.5%   +0.2%     +33.7%
+HHS ends the COVID test EUA declaration (Federal Register, Jul 2) 07-01>07-07            -6.5%   +0.2%   +3.1%      -6.7%
+Q3 results and the 10-Q with the SOFIA Combo language (both after the Nov 3 close) 11-03>11-06  -24.1%   +0.1%   +0.4%     -24.1%
+December slide, no company news 12-08>12-15                                             -16.6%   -4.9%   -5.0%     -11.7%
+Rebound into the Dec 18 close 12-15>12-18                                               +10.6%   +1.9%   +1.2%      +8.6%
+Whole stretch since the notice 07-01>12-18                                              -55.1%  +23.8%  +11.6%     -78.8%
+
+Part 2. EV / 2026 EBITDA guide midpoint in force on the day
+  2026-06-26  price  13.79  EV  3761.9  guide  622.5  multiple  6.04x
+  2026-07-01  price  18.18  EV  4063.1  guide  622.5  multiple  6.53x
+  2026-11-03  price  14.09  EV  3782.5  guide  550.0  multiple  6.88x
+  2026-12-18  price   8.17  EV  3376.3  guide  542.5  multiple  6.22x
+  At the 2026-06-26 multiple of 6.04x, the Dec 18 price implies EBITDA of 558.7, -16.2 below the current guide midpoint
+  At the 2026-11-03 multiple of 6.88x, the Dec 18 price implies EBITDA of 490.9, 51.6 below the current guide midpoint
+  On Jun 26 the same EV was 6.84x the $550m guide the company moved to on Aug 6, so the no-news multiple sits between 6.04x and 6.84x; at those, the Dec 18 price implies EBITDA of 558.7 to 493.6
+
+QDEL daily move against the peer median, Jan-Jun 2026: standard deviation 5.15% a day
+  Point of Care sale talk reported                             1 sessions +33.7%  = +6.5 standard deviations
+  HHS ends the COVID test EUA declaration (Federal Register, J 3 sessions -6.7%  = -0.8 standard deviations
+  Q3 results and the 10-Q with the SOFIA Combo language (both  3 sessions -24.1%  = -2.7 standard deviations
+  December slide, no company news                              5 sessions -11.7%  = -1.0 standard deviations
+  Rebound into the Dec 18 close                                3 sessions +8.6%  = +1.0 standard deviations
